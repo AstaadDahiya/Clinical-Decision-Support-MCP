@@ -1,0 +1,16 @@
+{
+  "name": "clinical-decision-support",
+  "version": "1.0.0",
+  "description": "MCP server for clinical decision support — treatment guidelines, drug dosing, and contraindication checks using Gemini",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.1",
+    "cors": "^2.8.6",
+    "dotenv": "^16.4.5",
+    "express": "^5.2.1"
+  }
+}
